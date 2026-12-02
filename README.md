@@ -30,7 +30,7 @@
 | 原始目录 | `Python/26HelloFlask` |
 | 早期聚合仓库 | [`Python-Demo`](https://github.com/YuZhangWang/Python-Demo) |
 | 独立仓库 | [`PythonHelloFlask`](https://github.com/YuZhangWang/PythonHelloFlask) |
-| 配套博客 | [Flask 入门服务](https://yuzhang.wang/project-python-hello-flask/) |
+| 配套博客 | [Flask 入门服务](https://yuzhang.wang/301-python-hello-flask/) |
 
 ## 目录结构
 
@@ -124,7 +124,7 @@ if __name__ == "__main__":
 
 ## 相关文章
 
-- 博客文章：[Flask 入门服务](https://yuzhang.wang/project-python-hello-flask/)
+- 博客文章：[Flask 入门服务](https://yuzhang.wang/301-python-hello-flask/)
 - GitHub 仓库：[PythonHelloFlask](https://github.com/YuZhangWang/PythonHelloFlask)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
